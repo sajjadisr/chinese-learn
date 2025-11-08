@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/chinese-learn/static/css/main.c0df5fce.css",
+    "main.js": "/chinese-learn/static/js/main.3f9bb004.js",
+    "index.html": "/chinese-learn/index.html",
+    "main.c0df5fce.css.map": "/chinese-learn/static/css/main.c0df5fce.css.map",
+    "main.3f9bb004.js.map": "/chinese-learn/static/js/main.3f9bb004.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c0df5fce.css",
+    "static/js/main.3f9bb004.js"
+  ]
+}

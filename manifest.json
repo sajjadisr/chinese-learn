@@ -1,0 +1,28 @@
+{
+  "name": "ChineseMaster - یادگیری چینی",
+  "short_name": "ChineseMaster",
+  "description": "یادگیری هوشمند زبان چینی - Smart Chinese Learning",
+  "start_url": "/chinese-learn/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ef4444",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/chinese-learn/chainese.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/chinese-learn/chainese.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "fa",
+  "dir": "rtl",
+  "prefer_related_applications": false
+}
