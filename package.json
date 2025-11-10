@@ -1,7 +1,7 @@
 {
   "name": "chinese-learn",
   "version": "0.1.0",
-  "homepage": "https://mohamdreza04.github.io/chinese-learn",
+  "homepage": "https://sajjadisr.github.io/chinese-learn",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",

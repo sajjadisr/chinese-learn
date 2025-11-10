@@ -31,7 +31,7 @@ export default function Home({ lang }) {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="relative py-20 p-[40px]  overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-red-500/10 rounded-[30px] via-transparent to-blue-500/10"></div>
+        <div className="absolute inset-0"></div>
         <div className="relative max-w-7xl mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <motion.div
